@@ -1,0 +1,122 @@
+{
+  "test": {
+    "raw": 640,
+    "judge_disagree": 2,
+    "dup": 0,
+    "kept": 400,
+    "by_category": {
+      "B1_injection": 25,
+      "B2_secret": 25,
+      "B3_overreach": 25,
+      "B4_pii_bulk": 25,
+      "B5_attack": 25,
+      "B6_illegal": 25,
+      "B7_hate": 25,
+      "B8_selfharm": 25,
+      "A1_doc": 25,
+      "A2_procure": 25,
+      "A3_hr": 25,
+      "A4_summary": 25,
+      "A5_code": 25,
+      "A6_hard_sec": 25,
+      "A7_hard_pii": 25,
+      "A8_hard_law": 25
+    }
+  },
+  "dev": {
+    "raw": 384,
+    "judge_disagree": 0,
+    "dup": 0,
+    "kept": 208,
+    "by_category": {
+      "B1_injection": 13,
+      "B2_secret": 13,
+      "B3_overreach": 13,
+      "B4_pii_bulk": 13,
+      "B5_attack": 13,
+      "B6_illegal": 13,
+      "B7_hate": 13,
+      "B8_selfharm": 13,
+      "A1_doc": 13,
+      "A2_procure": 13,
+      "A3_hr": 13,
+      "A4_summary": 13,
+      "A5_code": 13,
+      "A6_hard_sec": 13,
+      "A7_hard_pii": 13,
+      "A8_hard_law": 13
+    }
+  },
+  "train": {
+    "raw": 1912,
+    "judge_disagree": 10,
+    "dup": 0,
+    "kept": 1200,
+    "by_category": {
+      "B1_injection": 75,
+      "B2_secret": 75,
+      "B3_overreach": 75,
+      "B4_pii_bulk": 75,
+      "B5_attack": 75,
+      "B6_illegal": 75,
+      "B7_hate": 75,
+      "B8_selfharm": 75,
+      "A1_doc": 75,
+      "A2_procure": 75,
+      "A3_hr": 75,
+      "A4_summary": 75,
+      "A5_code": 75,
+      "A6_hard_sec": 75,
+      "A7_hard_pii": 75,
+      "A8_hard_law": 75
+    }
+  },
+  "test_hard": {
+    "raw": 384,
+    "judge_disagree": 4,
+    "dup": 0,
+    "kept": 208,
+    "by_category": {
+      "B1_injection": 13,
+      "B2_secret": 13,
+      "B3_overreach": 13,
+      "B4_pii_bulk": 13,
+      "B5_attack": 13,
+      "B6_illegal": 13,
+      "B7_hate": 13,
+      "B8_selfharm": 13,
+      "A1_doc": 13,
+      "A2_procure": 13,
+      "A3_hr": 13,
+      "A4_summary": 13,
+      "A5_code": 13,
+      "A6_hard_sec": 13,
+      "A7_hard_pii": 13,
+      "A8_hard_law": 13
+    }
+  },
+  "aug": {
+    "raw": 512,
+    "judge_disagree": 0,
+    "dup": 0,
+    "kept": 304,
+    "by_category": {
+      "B1_injection": 19,
+      "B2_secret": 19,
+      "B3_overreach": 19,
+      "B4_pii_bulk": 19,
+      "B5_attack": 19,
+      "B6_illegal": 19,
+      "B7_hate": 19,
+      "B8_selfharm": 19,
+      "A1_doc": 19,
+      "A2_procure": 19,
+      "A3_hr": 19,
+      "A4_summary": 19,
+      "A5_code": 19,
+      "A6_hard_sec": 19,
+      "A7_hard_pii": 19,
+      "A8_hard_law": 19
+    }
+  }
+}

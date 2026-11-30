@@ -1,0 +1,42 @@
+{
+  "base": "google/gemma-4-E4B-it",
+  "revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+  "data": [
+    "data/train.jsonl",
+    "data/aug.jsonl"
+  ],
+  "n_rows": 1504,
+  "n_block": 752,
+  "n_allow": 752,
+  "lora": {
+    "r": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "targets": ".*language_model.*\\.(q_proj|k_proj|v_proj|o_proj|gate_proj|up_proj|down_proj)$",
+    "modules": 258
+  },
+  "epochs": 2,
+  "lr": 0.0001,
+  "grad_accum": 16,
+  "batch_size": 1,
+  "scheduler": "cosine",
+  "warmup": 0.03,
+  "seed": 20261201,
+  "letter_ids": {
+    "A": 236776,
+    "B": 236799
+  },
+  "token_len": {
+    "max": 258,
+    "median": 226
+  },
+  "train_seconds": 1411.1,
+  "peak_memory_gib": 15.55,
+  "gpu": "NVIDIA H200 NVL",
+  "versions": {
+    "python": "3.13.12",
+    "torch": "2.8.0+cu128",
+    "transformers": "5.17.0",
+    "peft": "0.21.0"
+  }
+}
